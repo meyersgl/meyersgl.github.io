@@ -1,24 +1,20 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The Social Democratic Market Platform: a policy framework for shared prosperity, competitive markets, democratic accountability, and national resilience.">
-  <meta name="theme-color" content="#14263d">
+  <title>Gregory L. Meyers | Support Operations and Data Analyst</title>
+  <meta name="description" content="Gregory L. Meyers: service engineer at Daktronics for 15 years, US Air Force veteran, and support operations and data analyst. SQL, Power BI, Salesforce, PowerShell.">
   <meta name="author" content="Gregory L. Meyers">
-  <link rel="canonical" href="https://meyersgl.github.io/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="The Social Democratic Market Platform">
-  <meta property="og:title" content="The Social Democratic Market Platform | Policy Framework">
-  <meta property="og:description" content="A working-draft policy framework for shared prosperity, competitive markets, democratic accountability, and national resilience. Open to expert review.">
-  <meta property="og:url" content="https://meyersgl.github.io/">
+  <meta name="theme-color" content="#14263d">
+  <link rel="canonical" href="https://glmeyers.com/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Gregory L. Meyers | Support Operations and Data Analyst">
+  <meta property="og:description" content="Service engineer at Daktronics for 15 years, US Air Force veteran, and support operations and data analyst.">
+  <meta property="og:url" content="https://glmeyers.com/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="The Social Democratic Market Platform | Policy Framework">
-  <meta name="twitter:description" content="A working-draft policy framework open to expert review.">
-  <title>The Social Democratic Market Platform | Policy Framework</title>
   <style>
     :root {
-      color-scheme: light;
       --ink: #172536;
       --muted: #586779;
       --navy: #14263d;
@@ -28,335 +24,213 @@
       --paper: #f5f7f9;
       --white: #fff;
       --line: #dce3e9;
-      --soft-blue: #edf3f8;
-      --max: 1120px;
+      --soft: #edf3f8;
+      --max: 980px;
       --shadow: 0 12px 34px rgba(20,38,61,.07);
+      --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.7 Georgia, "Times New Roman", serif; }
-    h1,h2,h3,h4,nav,.eyebrow,.button,.meta,.tag,.small-label { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    h1,h2,h3,h4 { line-height: 1.2; letter-spacing: -.025em; }
-    h2 { font-size: clamp(1.7rem,3vw,2.25rem); margin: 0 0 .85rem; }
-    h3 { font-size: 1.18rem; margin: 0 0 .6rem; }
-    p { margin: 0 0 1rem; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 16px/1.65 var(--sans); }
     a { color: var(--blue); }
-    .skip-link { position:absolute; left:-999px; top:0; background:#fff; color:var(--navy); padding:.7rem 1rem; z-index:100; font:700 .9rem Inter,sans-serif; }
-    .skip-link:focus { left:1rem; top:1rem; }
-    a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
     .wrap { width: min(var(--max), calc(100% - 2.5rem)); margin-inline: auto; }
-    .topline { background: #0e1c2d; color: #d8e1ea; font: 600 .76rem/1.4 Inter, sans-serif; letter-spacing: .09em; text-transform: uppercase; }
-    .topline .wrap { display:flex; justify-content:space-between; gap:1rem; padding:.65rem 0; }
-    .topline a { color:#fff; text-decoration:none; }
-    header { color: #fff; background: linear-gradient(125deg, rgba(20,38,61,.98), rgba(32,59,89,.95)); border-bottom: 4px solid var(--gold); }
-    .hero { padding: clamp(3.5rem,8vw,6.4rem) 0 4rem; max-width: 900px; }
-    .eyebrow { color: #e7bd7c; text-transform: uppercase; font-size: .76rem; font-weight: 750; letter-spacing: .16em; margin-bottom: 1.1rem; }
-    h1 { font-size: clamp(2.4rem,6vw,4.4rem); max-width: 850px; margin: 0 0 1.2rem; font-weight: 760; }
-    .hero .lead { color: #e0e8ef; font: 400 clamp(1.08rem,2.3vw,1.35rem)/1.65 Inter, sans-serif; max-width: 780px; margin-bottom: 1.4rem; }
-    .hero .motto { color: #fff; font: 700 clamp(1.05rem,2vw,1.25rem)/1.5 Inter, sans-serif; border-left: 3px solid var(--gold); padding-left: 1rem; margin: 1.8rem 0 0; }
-    .status { display:inline-flex; align-items:center; gap:.5rem; padding:.4rem .75rem; border:1px solid rgba(255,255,255,.28); border-radius:99px; color:#f2dfc2; font:650 .78rem Inter,sans-serif; }
-    nav { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.97); border-bottom:1px solid var(--line); backdrop-filter:blur(10px); }
-    .nav-inner { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; min-height:62px; }
-    .brand { color:var(--navy); font-weight:800; text-decoration:none; font-size:.92rem; white-space:nowrap; }
-    .nav-links { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:1.2rem; }
-    .nav-links a { color:#33475b; text-decoration:none; font-size:.84rem; font-weight:650; }
-    .nav-links a:hover { color:var(--blue); }
-    main { padding:3.4rem 0 4rem; }
-    section { margin:0 0 4.5rem; }
-    .section-intro { max-width:780px; color:var(--muted); font-size:1.06rem; }
-    .small-label { color:var(--blue); text-transform:uppercase; font-weight:800; letter-spacing:.13em; font-size:.72rem; margin-bottom:.65rem; }
-    .opening-grid { display:grid; grid-template-columns:1.55fr .85fr; gap:1.5rem; align-items:stretch; }
-    .panel { background:var(--white); border:1px solid var(--line); border-radius:12px; padding:clamp(1.35rem,3vw,2rem); box-shadow:var(--shadow); }
-    .panel-dark { color:#fff; background:var(--navy); border-color:var(--navy); }
-    .panel-dark p,.panel-dark li { color:#dce5ed; }
-    .panel-dark h2,.panel-dark h3 { color:#fff; }
-    .button-row { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:1.5rem; }
-    .button { display:inline-flex; align-items:center; justify-content:center; min-height:46px; padding:.75rem 1rem; border-radius:6px; background:var(--navy); color:#fff; text-decoration:none; font-size:.88rem; font-weight:750; border:1px solid var(--navy); }
-    .button:hover { background:var(--navy-2); }
-    .button.secondary { background:#fff; color:var(--navy); border-color:#bdcbd7; }
-    .button.secondary:hover { background:var(--soft-blue); }
-    .meta { color:var(--muted); font-size:.82rem; }
-    .principles { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.7rem; }
-    .principle { padding:1.15rem; background:var(--soft-blue); border-top:3px solid var(--blue); border-radius:5px; }
-    .principle strong { display:block; color:var(--navy); font:750 1rem Inter,sans-serif; margin-bottom:.35rem; }
-    .principle span { color:var(--muted); font-size:.91rem; }
-    .policy-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.1rem; margin-top:1.6rem; }
-    .policy-card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1.5rem; }
-    .policy-card h3 { color:var(--navy); padding-bottom:.8rem; border-bottom:1px solid var(--line); }
-    .policy-card ul { padding-left:1.15rem; margin:.8rem 0 0; }
-    .policy-card li { margin:.55rem 0; color:#435366; }
-    .policy-card strong { color:var(--ink); }
-    .two-col { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
-    .steps { counter-reset:step; list-style:none; padding:0; margin:1.2rem 0 0; }
-    .steps li { position:relative; padding:0 0 1.1rem 3rem; border-left:1px solid #c8d4df; margin-left:.8rem; }
-    .steps li:last-child { border-left-color:transparent; }
-    .steps li::before { counter-increment:step; content:counter(step); position:absolute; left:-.9rem; top:0; width:1.8rem; height:1.8rem; border-radius:50%; display:grid; place-items:center; color:#fff; background:var(--blue); font:750 .8rem Inter,sans-serif; }
-    .steps strong { display:block; font-family:Inter,sans-serif; margin-bottom:.2rem; }
-    .review-list { padding-left:1.2rem; }
-    .review-list li { margin:.5rem 0; }
-    .note { background:#fff8ed; border:1px solid #ead8bb; border-left:4px solid var(--gold); border-radius:6px; padding:1rem 1.2rem; color:#59482f; }
-    .author-grid { display:grid; grid-template-columns:1.4fr .6fr; gap:1.5rem; align-items:center; }
-    .author-mark { background:var(--soft-blue); border:1px solid var(--line); border-radius:10px; padding:1.6rem; text-align:center; }
-    .author-mark strong { display:block; color:var(--navy); font:800 1.1rem Inter,sans-serif; }
-    .author-mark span { display:block; color:var(--muted); font:650 .75rem Inter,sans-serif; text-transform:uppercase; letter-spacing:.1em; margin-top:.4rem; }
-    footer { color:#d9e2eb; background:#0e1c2d; padding:2.2rem 0; font: .86rem/1.6 Inter,sans-serif; }
-    footer .foot { display:flex; justify-content:space-between; gap:1.5rem; flex-wrap:wrap; }
-    footer a { color:#fff; }
-    @media (max-width:760px) {
-      .topline .wrap { justify-content:center; text-align:center; }
-      .topline .wrap span:last-child { display:none; }
-      .nav-inner { align-items:flex-start; flex-direction:column; padding:.8rem 0; gap:.5rem; }
-      .nav-links { justify-content:flex-start; gap:.65rem 1rem; }
-      .opening-grid,.two-col,.author-grid { grid-template-columns:1fr; }
-      .principles { grid-template-columns:1fr; }
-      .policy-grid { grid-template-columns:1fr; }
-      main { padding-top:2.3rem; }
+    .skip-link { position: absolute; left: -999px; top: 0; background: #fff; color: var(--navy); padding: .7rem 1rem; z-index: 10; font-weight: 700; }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+
+    header { background: linear-gradient(135deg, var(--navy), var(--navy-2)); color: #fff; padding: 4.5rem 0 3.5rem; }
+    .eyebrow { color: #e7c48f; font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 .8rem; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1; letter-spacing: -.03em; margin: 0 0 .6rem; }
+    .headline { font-size: clamp(1.1rem, 2.6vw, 1.35rem); color: #d8e1ea; margin: 0 0 1.4rem; }
+    .contact-row { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; font-size: .95rem; color: #d8e1ea; margin: 0; padding: 0; list-style: none; }
+    .contact-row a { color: #fff; text-decoration-color: rgba(255,255,255,.4); }
+    .buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
+    .button { display: inline-block; padding: .75rem 1.2rem; border-radius: 8px; font-weight: 700; font-size: .95rem; text-decoration: none; background: var(--gold); color: var(--navy); }
+    .button.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.45); }
+    .button.dark { background: var(--navy); color: #fff; }
+
+    main { padding: 2.5rem 0 3rem; }
+    section { margin: 0 0 2.6rem; }
+    h2 { font-size: clamp(1.35rem, 3vw, 1.7rem); letter-spacing: -.02em; margin: 0 0 .9rem; color: var(--navy); }
+    h3 { font-size: 1.05rem; margin: 0 0 .25rem; color: var(--navy); }
+    p { margin: 0 0 1rem; }
+    .label { color: var(--gold); font-weight: 700; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .4rem; }
+    .panel { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; box-shadow: var(--shadow); }
+
+    .notice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; background: var(--soft); border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 2.6rem; }
+    .notice p { margin: 0; }
+
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+    .stat { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.25rem; }
+    .stat strong { display: block; font-size: 2rem; line-height: 1.1; color: var(--navy); letter-spacing: -.02em; }
+    .stat span { color: var(--muted); font-size: .93rem; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+    .tags li { background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: .35rem .85rem; font-size: .9rem; }
+
+    .timeline { display: grid; gap: 1rem; }
+    .job { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; }
+    .job .when { color: var(--muted); font-size: .9rem; white-space: nowrap; }
+    .job .where { color: var(--muted); font-size: .93rem; grid-column: 1 / -1; margin: 0; }
+    .job ul { grid-column: 1 / -1; margin: .5rem 0 0; padding-left: 1.2rem; }
+    .job li { margin-bottom: .3rem; }
+
+    .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .project { background: var(--navy); color: #e9eef3; border-radius: 12px; padding: 1.6rem; }
+    .project h3 { color: #fff; font-size: 1.25rem; }
+    .project p { color: #d8e1ea; }
+
+    dl.contact { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.2rem; margin: 0; }
+    dl.contact dt { font-weight: 700; color: var(--navy); }
+    dl.contact dd { margin: 0; overflow-wrap: anywhere; }
+
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: .9rem; }
+
+    @media (max-width: 560px) {
+      header { padding: 3rem 0 2.5rem; }
+      .job { grid-template-columns: 1fr; }
+      .job .when { white-space: normal; }
     }
-    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print {
+      header { background: none; color: var(--ink); padding: 1rem 0; }
+      .headline, .contact-row, .contact-row a { color: var(--ink); }
+      .buttons, .notice, .skip-link { display: none; }
+      .panel, .stat { box-shadow: none; }
+    }
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#top">Skip to main content</a>
-  <div class="topline">
-    <div class="wrap"><span>Independent policy framework · Working draft</span><span>Open to substantive critique and peer review</span></div>
-  </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header>
-    <div class="wrap hero">
-      <div class="eyebrow">A governing framework for the 21st century</div>
-      <h1>The Social Democratic Market Platform</h1>
-      <p class="lead">A policy framework for shared prosperity, competitive markets, democratic accountability, scientific advancement, and national resilience.</p>
-      <span class="status">Working draft · Seeking independent review</span>
-      <p class="motto">Government provides the foundation. Citizens provide the ambition. Markets provide the growth.</p>
+    <div class="wrap">
+      <p class="eyebrow">Salem, South Dakota · Remote</p>
+      <h1>Gregory L. Meyers</h1>
+      <p class="headline">Support Operations and Data Analyst · Technical Operations</p>
+      <ul class="contact-row">
+        <li><a href="mailto:gregory@glmeyers.com">gregory@glmeyers.com</a></li>
+        <li><a href="https://www.linkedin.com/in/meyersgregory/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <div class="buttons">
+        <!-- RESUME LINK: once a resume PDF is in the repo (for example docs/Gregory_Meyers_Resume.pdf), remove these comment markers to show the button.
+        <a class="button" href="docs/Gregory_Meyers_Resume.pdf">Download resume (PDF)</a>
+        -->
+        <a class="button" href="https://www.linkedin.com/in/meyersgregory/" target="_blank" rel="noopener">View LinkedIn profile</a>
+        <a class="button ghost" href="#contact">Get in touch</a>
+      </div>
     </div>
   </header>
 
-  <nav aria-label="Main navigation">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top">SDM Platform</a>
-      <div class="nav-links">
-        <a href="#model">The Model</a>
-        <a href="#documents">Documents</a>
-        <a href="#policies">Policy Areas</a>
-        <a href="#implementation">Implementation</a>
-        <a href="#review">Peer Review</a>
-        <a href="#author">Author</a>
-      </div>
-    </div>
-  </nav>
+  <main id="main" class="wrap">
 
-  <main id="top" class="wrap">
-    <section class="opening-grid" id="model">
+
+    <section id="about">
+      <div class="label">About</div>
+      <h2>Fifteen years turning support work into data people can act on</h2>
+      <p>I am a Service Engineer at Daktronics, where I take Tier 3 escalations for control systems software, investigate defects with Product Development, and coordinate and track software fixes across hundreds of customer sites. Along the way I built the tools the work runs on: a SharePoint site that tracks managed software releases and PowerShell automation between Salesforce and Azure DevOps, with SQL and Power BI for reporting.</p>
+      <p>I am a US Air Force veteran with a BS in Computer Information Systems from DeVry University, and I am looking for a support operations or data analyst role where I can put that operational knowledge and reporting experience to work.</p>
+    </section>
+
+    <section id="impact" aria-labelledby="impact-heading">
+      <div class="label">By the numbers</div>
+      <h2 id="impact-heading">Selected results at Daktronics</h2>
+      <div class="stats">
+        <div class="stat"><strong>719</strong><span>escalations handled across 600+ customer sites since 2020</span></div>
+        <div class="stat"><strong>600+</strong><span>defect investigations sent to Product Development</span></div>
+        <div class="stat"><strong>412</strong><span>software validations across 262 sites tracked on a SharePoint site I built</span></div>
+        <div class="stat"><strong>100+</strong><span>knowledge base articles written</span></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="label">Tools</div>
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>SQL</li>
+        <li>Power BI</li>
+        <li>Excel</li>
+        <li>Salesforce</li>
+        <li>Azure DevOps</li>
+        <li>PowerShell</li>
+        <li>SharePoint</li>
+        <li>Defect investigation</li>
+        <li>Release tracking and validation</li>
+        <li>Knowledge base writing</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <div class="label">Experience</div>
+      <h2>Work history</h2>
+      <div class="timeline">
+        <div class="panel job">
+          <h3>Service Engineer, Daktronics</h3>
+          <span class="when">Sep 2018 to Present</span>
+          <p class="where">Brookings, SD · Remote since 2020</p>
+          <ul>
+            <li>Take escalations from the help desk for control systems software and work with development on fixes.</li>
+            <li>Coordinate and track deployment of software fixes to customer sites.</li>
+            <li>Built the managed release SharePoint site that tracks validation and testing across sites.</li>
+            <li>Building PowerShell automation that copies Salesforce issue records into Azure DevOps.</li>
+          </ul>
+        </div>
+        <div class="panel job">
+          <h3>IT Technician, Daktronics</h3>
+          <span class="when">Jun 2017 to Sep 2018</span>
+          <p class="where">Sioux Falls, SD · Internal and manufacturing IT support</p>
+        </div>
+        <div class="panel job">
+          <h3>Help Desk Technician, Daktronics</h3>
+          <span class="when">Aug 2011 to Jun 2017</span>
+          <p class="where">Sioux Falls, SD · Customer support, event support, and field engineer assistance</p>
+        </div>
+        <div class="panel job">
+          <h3>Communications, Navigation, and Mission Systems Specialist, US Air Force</h3>
+          <span class="when">2002 to 2006</span>
+          <p class="where">McChord AFB, WA · Separated as Senior Airman</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="label">Education</div>
+      <h2>Education</h2>
+      <div class="panel job">
+        <h3>BS, Computer Information Systems</h3>
+        <span class="when">2009</span>
+        <p class="where">DeVry University</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="label">Independent work</div>
+      <h2>Projects</h2>
+      <div class="two">
+        <div class="project">
+          <h3>The Social Democratic Market Platform</h3>
+          <p>A published, costed policy framework with three white papers, a public changelog, decision records, and an open invitation for expert review.</p>
+          <a class="button" href="platform/">Open the platform</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="label">Contact</div>
+      <h2>Get in touch</h2>
       <div class="panel">
-        <div class="small-label">The central proposition</div>
-        <h2>A strong public foundation. A dynamic market economy.</h2>
-        <p>The platform rejects a false choice between largely unrestricted markets and direct centralized state management. It proposes a public foundation for essential security and opportunity while relying on competitive markets, private initiative, and innovation to generate growth.</p>
-        <p>Its stated goals are universal opportunity, competitive economic growth, and democratic accountability. The framework is intended as a basis for evaluation and debate—not as a claim that every proposal has already been independently validated.</p>
-        <div class="button-row">
-          <a class="button" href="#documents">Explore the documents</a>
-          <a class="button secondary" href="#review">Review the framework</a>
-        </div>
-      </div>
-      <aside class="panel panel-dark">
-        <div class="small-label">At a glance</div>
-        <h3>Core areas of reform</h3>
-        <ul>
-          <li>Universal healthcare coverage</li>
-          <li>Paid leave and early-childhood support</li>
-          <li>Tuition-free public higher education</li>
-          <li>Competitive markets and anti-monopoly policy</li>
-          <li>Social Security financing and long-term reserves</li>
-          <li>AI governance, energy, and infrastructure</li>
-        </ul>
-        <p class="meta">The downloadable documents contain the full proposals and their supporting detail.</p>
-      </aside>
-    </section>
-
-    <section aria-labelledby="principles-heading">
-      <div class="small-label">Governing philosophy</div>
-      <h2 id="principles-heading">Three commitments guide the framework</h2>
-      <p class="section-intro">The platform seeks to combine public capacity with individual initiative and market competition. These commitments are meant to operate together, not as isolated policy slogans.</p>
-      <div class="principles">
-        <div class="principle"><strong>Universal opportunity</strong><span>Establish a dependable public foundation that supports security, access, and participation.</span></div>
-        <div class="principle"><strong>Competitive growth</strong><span>Use open markets, private enterprise, and innovation as engines of productivity and prosperity.</span></div>
-        <div class="principle"><strong>Democratic accountability</strong><span>Make public authority transparent, reviewable, fiscally responsible, and answerable to citizens.</span></div>
+        <dl class="contact">
+          <dt>Email</dt><dd><a href="mailto:gregory@glmeyers.com">gregory@glmeyers.com</a></dd>
+          <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/meyersgregory/" target="_blank" rel="noopener">linkedin.com/in/meyersgregory</a></dd>
+          <dt>Location</dt><dd>Salem, South Dakota (Central Time)</dd>
+        </dl>
+        <p style="margin:1rem 0 0;color:var(--muted)">Feedback on the policy platform is welcome too. See the <a href="platform/#contact">platform contact section</a>.</p>
       </div>
     </section>
 
-    <section id="documents">
-      <div class="small-label">Primary source documents</div>
-      <h2>Read the platform</h2>
-      <p class="section-intro">The executive summary and full platform are the primary source documents. Both documents are available as PDFs below.</p>
-      <div class="two-col" style="margin-top:1.5rem">
-        <article class="panel">
-          <h3>Executive Summary</h3>
-          <p>A shorter introduction to the platform's governing model, major policy proposals, and fiscal principles.</p>
-          <p class="meta">PDF · Executive_Summary_v1 · Edition v1, November 2026</p>
-          <a class="button" href="docs/Executive_Summary_v1.pdf">Open executive summary</a>
-        </article>
-        <article class="panel">
-          <h3>Full Platform</h3>
-          <p>The comprehensive policy document covering the platform's principles, institutions, and proposed reforms.</p>
-          <p class="meta">PDF · Full_Platform_v1 · Edition v1, November 2026</p>
-          <a class="button" href="docs/Full_Platform_v1.pdf">Open full platform</a>
-        </article>
-      </div>
-      <p class="meta" style="margin-top:1.1rem">A one-page overview is also available: <a href="docs/One_Pager_v1.pdf">One-page summary (PDF)</a>.</p>
-    </section>
-
-    <section id="policies">
-      <div class="small-label">Policy architecture</div>
-      <h2>Selected policy frameworks</h2>
-      <p class="section-intro">These summaries highlight selected mechanisms described in the platform. They are summaries, not substitutes for the full text.</p>
-      <div class="policy-grid">
-        <article class="policy-card">
-          <h3>Healthcare infrastructure</h3>
-          <ul>
-            <li><strong>Universal coverage:</strong> A consolidated financing layer paired with independent clinical delivery.</li>
-            <li><strong>Innovation:</strong> Variable market exclusivity of 7 to 15 years for new therapies, based on R&amp;D investment, therapeutic benefit, and public-health impact, followed by a public patent option (public manufacturing rights and generic competition).</li>
-            <li><strong>Rural access:</strong> Reimbursement adjusted by a geographic volatility index, plus stabilization payments intended to prevent closures of rural hospitals, critical access hospitals, and community clinics.</li>
-          </ul>
-        </article>
-        <article class="policy-card">
-          <h3>Social Security and long-term finance</h3>
-          <ul>
-            <li><strong>Payroll-tax cap reform:</strong> Income above designated thresholds would contribute to Social Security financing, concentrated among the highest earners. Specific thresholds and rates are left to implementing legislation.</li>
-            <li><strong>Non-accumulation rule:</strong> Additional contributions above upper-income thresholds strengthen trust-fund finances and minimum benefits without automatically raising high-income retirement benefits.</li>
-            <li><strong>Anti-sheltering:</strong> Pass-through business income (partnerships, S-corporations, and sole proprietorships) remains subject to contributions above thresholds, and structures designed mainly to avoid them face corrective taxation.</li>
-            <li><strong>Endowment:</strong> A defined share of wealth-tax revenue would be invested in diversified, passive, nonvoting vehicles for the Trust Fund, kept separate from the recession-stabilization reserve.</li>
-          </ul>
-        </article>
-        <article class="policy-card">
-          <h3>Frontier AI governance</h3>
-          <ul>
-            <li><strong>Containment and reporting:</strong> Dangerous capabilities are tested only in isolated environments, with independent evaluation before deployment, prompt incident reporting, shutdown mechanisms for deployed systems, and whistleblower protection.</li>
-            <li><strong>Capability-based oversight:</strong> Systems are evaluated on demonstrated capability (such as autonomous cyber activity and self-replication attempts), not hardware measures alone, with thresholds updated periodically.</li>
-            <li><strong>Auditing:</strong> Regulators may run randomized independent tests of deployed systems.</li>
-            <li><strong>Accountability:</strong> Developers bear responsibility for measurable harms from autonomous operation outside intended safety boundaries; the detailed liability framework remains to be specified.</li>
-          </ul>
-        </article>
-        <article class="policy-card">
-          <h3>Climate, energy, and infrastructure</h3>
-          <ul>
-            <li><strong>Pollution pricing:</strong> A predictable, gradually increasing carbon fee collected where fossil fuels enter the economy, plus a measured methane fee on major sources, with a significant share of carbon-fee revenue returned to households as equal per-person dividends.</li>
-            <li><strong>Trade:</strong> A border carbon adjustment limited to steel, aluminum, and cement, intended to address emissions leakage.</li>
-            <li><strong>Coordinated review:</strong> Federal coordination of review for nationally significant energy infrastructure, such as interstate transmission, with funded permitting staff and clear timelines. Environmental and safety reviews are not weakened.</li>
-            <li><strong>Energy mix:</strong> A clean-energy mix of advanced nuclear, wind, solar, and hydroelectric power, tailored by region and supported by storage and transmission.</li>
-          </ul>
-        </article>
-        <article class="policy-card">
-          <h3>Democratic and constitutional accountability</h3>
-          <ul>
-            <li><strong>Federal service age limits:</strong> A proposed constitutional age limit of 68 for federal elected officials and federal judges.</li>
-            <li><strong>Campaign finance:</strong> A proposed constitutional framework allowing reasonable limits on independent political expenditures while preserving speech, press, and association rights.</li>
-            <li><strong>Emergency powers:</strong> Emergency declarations expire automatically unless renewed by joint resolution of Congress, with limits on powers unrelated to the underlying emergency.</li>
-          </ul>
-        </article>
-      </div>
-      <div class="panel" style="margin-top:1.1rem">
-        <h3>Also covered in the full platform</h3>
-        <p style="margin:0">Reproductive health and abortion access; firearm safety; immigration and border administration; criminal justice and public safety; defense and foreign policy; housing; K-12 education and student loans; agriculture and farm programs; paid leave, childcare, and eldercare; national service; science and space; disaster resilience; and elections, voting, and Department of Justice independence.</p>
-      </div>
-    </section>
-
-    <section id="fiscal">
-      <div class="small-label">Fiscal discipline</div>
-      <h2>Funding before expansion</h2>
-      <div class="two-col">
-        <div>
-          <p class="section-intro">The executive summary establishes a governing rule: major programs should not take effect without an identified funding source and an independent cost estimate. Implementation should be phased, and recurring obligations should be paired with durable revenue.</p>
-          <p>The document identifies potential revenue and savings categories—including a targeted wealth tax, Social Security financing changes, carbon pricing net of dividends, progressive income taxation, fraud and waste recovery, and verified public-system savings.</p>
-        </div>
-        <div class="panel">
-          <h3>What the fiscal framework calls for</h3>
-          <ul class="review-list">
-            <li>Independent, nonpartisan cost estimates before implementation.</li>
-            <li>Published revenue assessments and stated assumptions.</li>
-            <li>Phased implementation rather than unfunded immediate expansion.</li>
-            <li>Borrowing for productive long-term assets, with durable funding for ongoing obligations.</li>
-            <li>Clear rules for reserve capitalization, use, and replenishment.</li>
-          </ul>
-        </div>
-      </div>
-      <p class="note"><strong>Important distinction:</strong> A funding framework is a governing commitment, not proof that the proposals are currently revenue-neutral or fiscally sustainable. This edition does not yet include dollar estimates for individual programs. Independent scoring and sensitivity analysis remain necessary work.</p>
-    </section>
-
-    <section id="implementation">
-      <div class="small-label">From proposal to evaluation</div>
-      <h2>A practical path toward policy readiness</h2>
-      <p class="section-intro">The platform is broad. A credible path forward should sequence the work, expose assumptions, and make the unresolved questions visible.</p>
-      <ol class="steps">
-        <li><strong>Define the policy mechanisms</strong>Clarify eligibility, benefits, administration, enforcement, transition rules, and the agencies responsible for delivery.</li>
-        <li><strong>Model fiscal and economic effects</strong>Estimate costs, revenues, distributional effects, growth impacts, and debt implications across conservative, central, and high-impact scenarios.</li>
-        <li><strong>Test legal and constitutional design</strong>Obtain specialist analysis of federal authority, constitutional amendments, rights, institutional independence, and foreseeable litigation.</li>
-        <li><strong>Sequence implementation</strong>Separate foundational near-term reforms from major structural changes and longer-term initiatives; identify dependencies and milestones.</li>
-        <li><strong>Publish review and revisions</strong>Document expert feedback, disagreements, evidence, changes made, and questions that remain unresolved.</li>
-      </ol>
-    </section>
-
-    <section id="review">
-      <div class="small-label">Independent scrutiny</div>
-      <h2>Peer review is invited</h2>
-      <p class="section-intro">This project is being presented for critical evaluation. Agreement is not a prerequisite for useful feedback; identifying weak assumptions, unintended effects, and implementation barriers is the purpose of review.</p>
-      <div class="two-col" style="margin-top:1.5rem">
-        <div class="panel">
-          <h3>Areas where expert review would be especially valuable</h3>
-          <ul class="review-list">
-            <li>Public finance, tax design, and long-term fiscal sustainability.</li>
-            <li>Healthcare economics, insurance design, and provider payment.</li>
-            <li>Social Security actuarial analysis and reserve governance.</li>
-            <li>Constitutional law and administrative law.</li>
-            <li>Competition policy, energy regulation, and AI governance.</li>
-            <li>Public administration, transition costs, and implementation capacity.</li>
-          </ul>
-        </div>
-        <div class="panel">
-          <h3>Questions for reviewers</h3>
-          <ul class="review-list">
-            <li>Are the proposed mechanisms clear and internally consistent?</li>
-            <li>What costs, incentives, or distributional effects are missing?</li>
-            <li>Which proposals require redesign or stronger evidence?</li>
-            <li>What legal or administrative obstacles are most significant?</li>
-            <li>What should be prioritized, delayed, or removed?</li>
-          </ul>
-          <a class="button secondary" href="https://github.com/meyersgl/meyersgl.github.io/issues" target="_blank" rel="noopener">Submit a comment or issue on GitHub</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="author">
-      <div class="small-label">Project authorship</div>
-      <div class="author-grid">
-        <div>
-          <h2>About the author</h2>
-          <p><strong>Gregory L. Meyers</strong> is the independent author of The Social Democratic Market Platform. The project reflects an interest in public systems, administrative efficiency, competitive markets, economic infrastructure, and the practical design of policy.</p>
-          <p>This website presents the author's proposals for discussion and independent evaluation. It does not imply institutional endorsement, professional certification, or completed third-party validation.</p>
-        </div>
-        <div class="author-mark">
-          <strong>Gregory L. Meyers</strong>
-          <span>Independent policy author</span>
-        </div>
-      </div>
-    </section>
-
-    <section aria-label="Publication note">
-      <p class="note"><strong>Document status:</strong> The downloadable PDFs are the controlling source for the detailed proposals. This website is an introductory guide; where the two differ, the PDFs govern.</p>
-      <div class="panel" id="edition" style="margin-top:1.1rem">
-        <h3>Edition and change log</h3>
-        <p class="meta" style="margin:0 0 .6rem">Current edition: v1 · November 2026</p>
-        <ul class="review-list">
-          <li><strong>v1 · November 2026:</strong> Initial public release of the Executive Summary and the Full Platform.</li>
-        </ul>
-        <p class="meta" style="margin:.6rem 0 0">Future editions will be listed here with their date and a summary of what changed.</p>
-      </div>
-    </section>
   </main>
 
   <footer>
-    <div class="wrap foot">
-      <div><strong>The Social Democratic Market Platform</strong><br>Independent policy work · Working draft for discussion and review</div>
-      <div><a href="#top">Back to top</a> · <a href="https://github.com/meyersgl/meyersgl.github.io" target="_blank" rel="noopener">Project repository</a></div>
-    </div>
+    <div class="wrap">© 2026 Gregory L. Meyers · <a href="platform/">Policy platform</a> · <a href="https://www.linkedin.com/in/meyersgregory/" target="_blank" rel="noopener">LinkedIn</a></div>
   </footer>
 </body>
 </html>
