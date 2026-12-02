@@ -38,13 +38,13 @@ This skill has three stops. Never skip one, and never treat an earlier yes as co
    | `CITATION.cff` | `version:` and `date-released:` |
    | `README.md` | Current edition line and the list of earlier editions |
    | `REVIEW.md` | Line 3 version |
-   | `index.html` | PDF links and labels, document status note (current and earlier editions), `Current edition:`, new edition list entry |
+   | `platform/index.html` (the platform web page; its PDF links start with `../docs/`) | PDF links and labels, document status note (current and earlier editions), `Current edition:`, new edition list entry |
 
    Make the replacements with a small Python script that checks each old string appears the expected number of times and aborts before writing if any count is wrong.
 
 4. Edition history entries go above the previous version's entry, matching its format exactly:
    - Title page: `Version X \| Month YYYY`, a blank line, then `<Name>. <what changed>.`
-   - `index.html`: an `<li>` with `<strong>vX <Name> · Month YYYY:</strong>`, a one or two sentence description, and the changelog link line.
+   - `platform/index.html`: an `<li>` with `<strong>vX <Name> · Month YYYY:</strong>`, a one or two sentence description, and the changelog link line.
 
    If Gregory did not supply the text, draft it from the Unreleased entries and mark it as a draft at Stop 1. This is public text: no dashes used as punctuation, and nothing that states a policy choice the changelog does not already record.
 5. `CHANGELOG.md`: rename `## Unreleased` to `## vX <Name> (Month D, YYYY)`, add `### Summary` with one bullet per change listed under it, and add a new empty `## Unreleased` above it.
@@ -55,7 +55,7 @@ This skill has three stops. Never skip one, and never treat an earlier yes as co
    ```
    Edition history entries and "earlier editions" lists are expected; anything else is probably a missed label.
 
-**STOP 1.** Show `git status` and `git diff --stat`, the leftover label list, and any drafted text. Remind Gregory that `index.html` will link to `docs/*_vX.pdf` files that do not exist until Part 3. Wait for a yes, then commit (`Release vX: version bump and changelog`) and push to `main`.
+**STOP 1.** Show `git status` and `git diff --stat`, the leftover label list, and any drafted text. Remind Gregory that `platform/index.html` will link to `../docs/*_vX.pdf` files that do not exist until Part 3. Wait for a yes, then commit (`Release vX: version bump and changelog`) and push to `main`.
 
 ## Part 2: tag
 

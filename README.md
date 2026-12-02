@@ -2,7 +2,7 @@
 
 *Government provides the foundation. Citizens provide the ambition. Markets provide the growth.*
 
-A working-draft policy platform by Gregory L. Meyers, open to expert review. The website is at **https://meyersgl.github.io/**.
+A working-draft policy platform by Gregory L. Meyers, open to expert review. The website is at **https://glmeyers.com/platform/**.
 
 ## Current edition
 
@@ -18,7 +18,7 @@ A working-draft policy platform by Gregory L. Meyers, open to expert review. The
 | [`data/`](data/) | Every cited statistic with its source and date, the revenue-to-use assignments, and the costing table. |
 | [`docs/`](docs/) | Published PDFs. Filenames stay stable so links keep working. |
 | [`templates/`](templates/) | Templates for chapters, white papers, and decision records. |
-| `index.html`, `style.css` | The website. |
+| `platform/index.html`, `style.css` | The platform web page. The root `index.html` is the author's personal home page at glmeyers.com. |
 
 ## How to review
 
