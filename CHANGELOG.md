@@ -4,6 +4,10 @@ Newest first. Each entry lists what changed and which decision records it follow
 
 ## Unreleased
 
+### Restore platform Markdown source
+- Restores the `platform/` Markdown master source (chapters, front matter, appendices, conclusion, and `build-order.txt`), removed by mistake when the landing page moved to its own repo. `build/build.sh` and the validators need these files. The old `platform/index.html` page stays removed, since the platform page now lives at the site root.
+- Fixes the site's link to Chapter 27, which pointed at the removed files.
+
 ### Correction: Universal Health Insurance cost benchmark
 - Corrects the Universal Health Insurance cost benchmark after review by the author of one of the cited estimates: comparable plans would add at least $32.6 trillion to $38.8 trillion to federal spending over ten years before long-term care, and more with it.
 - Website: version reference updated to v1.3.2. The Fiscal Discipline section now points to Appendix E.
