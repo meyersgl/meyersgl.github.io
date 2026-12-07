@@ -50,3 +50,4 @@ Each file records one settled policy or project choice: the question, the decisi
 | 0044 | Recovered fraud funds return to the originating program |
 | 0045 | Spending cap, recession-valve inflation threshold, and Reserve target set by rule |
 | 0046 | 4 percent nominal GDP level path replaces the 4–5 percent growth-rate target |
+| 0047 | UHI patient rights, administration without middlemen, health-care market separation, and medical debt relief |

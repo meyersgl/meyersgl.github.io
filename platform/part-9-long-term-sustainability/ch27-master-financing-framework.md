@@ -33,6 +33,7 @@ Each revenue stream shall be dedicated to the single use listed below. No revenu
 | Carbon Border Protection Tariff receipts (Section 20.3) | Shrinks over time | Equal per-person household dividend |
 | Strategic tariffs (Section 11.2.2) | Unpredictable | General Fund; never counted as platform financing |
 | Recovered fraud and improper payments (Section 14.4) | Unpredictable | Returned to the program they came from; not counted as platform revenue |
+| Medicare Advantage payment corrections for favorable selection and coding intensity (Section 5.1.6) | Ends when Medicare Advantage closes | Medicare's own trust funds; not counted as platform revenue |
 | Borrowing | — | Long-lived productive assets only, under Section 27.7 |
 
 ### 27.4 Program Funding Map \[Statute\]
@@ -41,7 +42,8 @@ Each major program shall draw only on the stream listed here. Independent cost e
 
 | Program | Recurring or one-time | Funded by |
 | --- | --- | --- |
-| Universal Health Insurance, including rural stabilization and the Medicaid transition | Recurring | Universal Health Insurance Trust Fund |
+| Universal Health Insurance, including rural stabilization, workforce programs, and the Medicaid transition | Recurring | Universal Health Insurance Trust Fund |
+| One-time medical debt relief (Section 5.7.2) | One-time | 10 percent carbon General Fund share |
 | Income security: SSI rules, SNAP changes, Earned Income Tax Credit, Child Tax Credit (Chapter 4) | Recurring | General Fund (tax fairness measures), first in the phase-in order (Section 27.9) |
 | Universal Adjustment Assistance training grants and triggered apprenticeship expansion (Sections 3.6.7 to 3.6.9) | Recurring, capped | General Fund (tax fairness measures), tier 1, step 5 (Section 27.9) |
 | Wage insurance (Section 3.6.7) | Recurring | Unemployment trust funds |
@@ -130,6 +132,8 @@ Programs in tiers 3 and 4 may also be paid from the smoothed transfer in Section
 - expansion remains subject to a fixed statutory ceiling for each program and to the spending cap in Section 27.6. The annual ceilings, indexed for inflation, are: research expansion, \$8 billion (Section 18.2.1); national service, \$1.25 billion (Section 25.2); National Farm Risk Protection Program enhancements, \$3 billion (Section 10.1.8); public housing developer operations, \$1 billion (Section 8.1.4); and state rent stabilization grants, \$500 million (Section 8.2.6), about \$137 billion in all over ten years;
 - construction of long-lived assets uses the Capital Investment Account (Section 27.5) and the borrowing rule in Section 27.7, and its debt service is paid through that account rather than waiting in the tier order;
 - the National Farm Risk Protection Program preserves current-law crop insurance commitments, and only its enhanced benefits are subject to the ceiling.
+
+**Universal Health Insurance capacity gates.** Universal Health Insurance follows its own phases (Section 5.1.6). Each phase after the first shall begin automatically once published capacity measures meet thresholds set in statute after independent analysis: primary-care clinicians per 100,000 residents, median waits for new primary-care and specialist appointments, and rural access under Section 5.3. If a measure falls short, the next phase waits until it is met, and the Secretary of Health and Human Services shall report the shortfall and the plan to close it to Congress each year. These gates add to, and never replace, the revenue conditions in Section 5.1.2.
 
 Paid leave is financed by its own trust fund (Section 3.3) and is not a General Fund program. Appendix B sets out the legislative path for each program. Programs with their own funding (Universal Health Insurance, Social Security, unemployment insurance) are phased in on their own schedules. Revenue from the loss of tax benefits under the rent stabilization floor (Section 8.2.3) goes to the General Fund and is not assigned to any program.
 

@@ -36,7 +36,7 @@ Government action shall focus on:
 
 - Anti-competitive behavior
 
-The additional duties in Sections 9.2.2, 9.2.3, and 9.2.5 shall apply only to firms that meet the Dominance Threshold (see Definitions).
+The additional duties in Sections 9.2.2, 9.2.3, and 9.2.5 shall apply only to firms that meet the Dominance Threshold (see Definitions). Section 9.2.7 sets structural rules for health care that apply by line of business, not by size.
 
 #### 9.2.2 Anti-Self-Preferencing Rule
 
@@ -86,7 +86,18 @@ A dedicated office shall monitor barriers facing:
 
 and provide annual recommendations to Congress.
 
-**Honest limit:** Conduct-based rules require proof of harm, which makes cases slow and expensive, and dominant firms can litigate for years. Interoperability mandates can create privacy and security risks and may lock in today's technical designs. Every application of the Dominance Threshold will be contested over how the market is defined. Enforcement depends on agency budgets and on courts that have narrowed antitrust doctrine over several decades.
+#### 9.2.7 Health-Care Market Separation
+
+Health care needs structural rules that ordinary markets do not. Patients cannot compare prices at the point of care, and when one company is both payer and seller it sets the prices it pays itself. The following rules apply to every firm in these lines of business, whatever its size:
+
+- A health insurer shall not own, be owned by, or share an owner with a pharmacy benefit manager.
+- A pharmacy benefit manager shall not own, be owned by, or share an owner with a pharmacy.
+- Firms that must separate shall complete divestiture within a period set in statute.
+- An insurer that owns or controls provider practices shall not favor them in networks, referrals, or payment, and its payments to affiliated providers shall be counted at market rates when its medical loss ratio is calculated.
+
+The Federal Trade Commission, the Department of Justice, and state attorneys general may enforce this section. Independent pharmacies, providers, plan sponsors, and patients injured by a violation may sue.
+
+**Honest limit:** Conduct-based rules require proof of harm, which makes cases slow and expensive, and dominant firms can litigate for years. Interoperability mandates can create privacy and security risks and may lock in today's technical designs. Every application of the Dominance Threshold will be contested over how the market is defined. Enforcement depends on agency budgets and on courts that have narrowed antitrust doctrine over several decades. Health-care separation (Section 9.2.7) will face years of litigation and may disrupt pharmacy access during divestiture. Once Universal Health Insurance reaches universal enrollment, its national fee schedule removes most of the gain from self-dealing in baseline care, which weakens the case for keeping the separation rules.
 
 ### 9.3 Rights-Based Data Privacy \[Statute\]
 
