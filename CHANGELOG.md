@@ -4,6 +4,14 @@ Newest first. Each entry lists what changed and which decision records it follow
 
 ## Unreleased
 
+### Universal Health Insurance: patient rights, administration, and market integrity (decision 0047)
+- Chapter 5: new Sections 5.4 (Patient Coverage Rights: statutory benefit floor, Coverage Standards Board, prior-authorization limits, appeals and enforcement), 5.5 (public administration with an ownership firewall and a public pharmacy benefit), 5.6 (public data, no gag clauses, conflict-of-interest and marketing rules), and 5.7 (medical debt credit-reporting ban and one-time debt relief), each with an honest limit.
+- Chapter 5: Section 5.1.3 adds phased site-neutral payment and payment in full; Section 5.1.5 funds workforce programs and a primary-care floor from the Trust Fund from Phase 1; Section 5.1.6 makes the Phase 1 buy-in offer the UHI benefit, corrects Medicare Advantage overpayments now, and closes Medicare Advantage at universal enrollment.
+- Chapter 9: new Section 9.2.7 separates health insurers from pharmacy benefit managers and pharmacy benefit managers from pharmacies, and bars insurers from favoring practices they own.
+- Chapter 27: Section 27.3 lists Medicare Advantage payment corrections as returned to Medicare's trust funds; Section 27.4 assigns one-time medical debt relief to the 10 percent carbon General Fund share; Section 27.9 adds capacity gates for UHI phases.
+- White paper (Universal Health Insurance): new sections on patient coverage rights, administration without middlemen, and medical debt relief; public pharmacy benefit, site-neutral payment, Phase 1, capacity gates, trade-offs, limitations, and sources updated to match.
+- Data: `data/revenue-streams.yml` adds the Medicare Advantage corrections stream; `data/costing.csv` adds one-time medical debt relief (not yet estimable).
+
 ### Restore platform Markdown source
 - Restores the `platform/` Markdown master source (chapters, front matter, appendices, conclusion, and `build-order.txt`), removed by mistake when the landing page moved to its own repo. `build/build.sh` and the validators need these files. The old `platform/index.html` page stays removed, since the platform page now lives at the site root.
 - Fixes the site's link to Chapter 27, which pointed at the removed files.

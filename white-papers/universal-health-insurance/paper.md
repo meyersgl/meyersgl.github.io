@@ -41,6 +41,12 @@ The proposal seeks to achieve those goals through:
 
 - National drug-price negotiation.
 
+- Enforceable patient coverage rights and limits on prior authorization.
+
+- Public administration and a public pharmacy benefit, without middlemen who profit from denials or rebates.
+
+- Relief from existing medical debt.
+
 - Strong support for rural healthcare access.
 
 - Phased implementation and continuous evaluation.
@@ -326,6 +332,10 @@ The objective is stability during transition.
 
 Medicare-based rates are lower than what private insurers pay hospitals today. In 2022, employers and private insurers paid hospitals an average of 254 percent of what Medicare would have paid for the same services \[3\]. Moving toward Medicare-based rates therefore needs to be gradual and monitored for access, closures, and workforce effects.
 
+The fee schedule would be site-neutral: the same service would earn the same payment whether it is delivered in a physician's office or a hospital outpatient department, with no separate facility fee. Site-neutral payment would phase in over five years, starting with services that are safely provided in offices, and critical access and other rural hospitals would be exempt.
+
+Participating providers would accept the fee-schedule payment as payment in full and could not bill patients for any balance. A provider that opts out would do so for all patients for at least two years, as Medicare requires today.
+
 Potential reforms beyond that point should be evaluated based on:
 
 - Provider participation.
@@ -350,6 +360,17 @@ The UHI system should negotiate pharmaceutical prices to maximize value for taxp
 
 Medicare already negotiates prices for selected drugs under current law: negotiated prices for the first ten Part D drugs took effect on January 1, 2026 \[5\]. This proposal would extend negotiation to the UHI system.
 
+## Public Pharmacy Benefit
+
+UHI would run its own pharmacy benefit rather than hiring pharmacy benefit managers. Three pharmacy benefit managers, each tied to a large insurer, handle most prescriptions in the United States today, and their revenue depends on rebates and fees that are hidden from the employers and patients they serve. Under UHI:
+
+- A national formulary would be chosen on net price and clinical value, with the reasons published.
+- Manufacturer rebates, spread pricing, and payments for formulary placement would be banned.
+- Pharmacies would be paid the drug's acquisition cost plus a fixed dispensing fee.
+- Any pharmacy that accepts these terms could participate.
+
+Savings from ending rebates and middleman fees would lower UHI contribution rates.
+
 ## Continued Innovation
 
 Drug-development incentives should remain strong.
@@ -373,6 +394,34 @@ Pharmaceutical production should remain primarily within the private sector.
 Government may contract private manufacturers to produce medicines necessary to meet public-health needs when shortages or access problems occur.
 
 The objective is balancing innovation with affordability.
+
+# Patient Coverage Rights
+
+Removing copays and deductibles removes cost as a barrier, but it raises a harder question: who decides what is covered? In a system with no cost sharing, the temptation to control spending through denials and paperwork is strong. Critics of single-payer proposals have pointed out that leaving coverage "at the discretion of the Secretary" lets a future political appointee narrow benefits \[9\]. This proposal closes that door.
+
+- **A statutory benefit floor.** The covered services listed above would be set in law. Only Congress could remove or narrow one. The Secretary of Health and Human Services could add services but not take them away.
+- **An independent Coverage Standards Board.** The Board would define "medically necessary" through published, evidence-based criteria, including the vaccines and preventive services UHI covers. Members would serve fixed terms, could be removed only for cause, and could take no industry income during or for five years after their service.
+- **Limits on prior authorization.** Prior authorization would be allowed only for a short published list of services with evidence of overuse or safety risk. Decisions would be due in 72 hours, or 24 hours when delay could cause serious harm, and a request not decided in time would be approved. Providers with high approval rates would be exempt, and no request could be denied by an automated system without review by a qualified clinician.
+- **Appeals and enforcement.** Patients could appeal any denial to independent external review and then to an administrative law judge. A patient harmed by an unlawful denial could sue, state attorneys general could enforce these rights, and pre-dispute arbitration agreements would not apply.
+
+These protections raise spending, because they remove tools for limiting how much care is used. Spending growth would instead be controlled through provider payment rates and workforce capacity.
+
+# Administration Without Middlemen
+
+Much of the cost and frustration of the current system comes from a middle layer of insurers, pharmacy benefit managers, and the companies they own. The largest insurers now own pharmacy benefit managers, pharmacies, and physician practices, and can pay themselves more than they pay independent providers. One study found that UnitedHealthcare paid physician practices owned by its affiliate Optum 17 percent more on average than it paid other practices \[10\].
+
+This proposal addresses the middle layer in three ways:
+
+- **Public administration with a firewall.** The Centers for Medicare & Medicaid Services would administer UHI. Claims could be processed by regional contractors paid a flat fee per claim, as in traditional Medicare, but no contractor could own, be owned by, or share an owner with a provider, pharmacy benefit manager, pharmacy, drug manufacturer, or supplemental insurer. A contractor's pay would never depend on whether claims are paid or denied.
+- **Structural separation during the transition.** Until UHI is universal, private insurance remains the main coverage for many Americans. Health insurers could not own pharmacy benefit managers, and pharmacy benefit managers could not own pharmacies, in line with bipartisan proposals in Congress \[11\]. Insurers that own provider practices could not favor them, and payments to affiliated providers would count at market rates in medical loss ratio calculations (Platform Section 9.2.7).
+- **Transparency.** UHI would publish de-identified claims data, payments to each provider, its own administrative costs, and every vote of its payment commission and Coverage Standards Board. Contracts among providers, insurers, pharmacy benefit managers, and employers could not contain gag clauses that hide prices or rebate terms.
+
+# Medical Debt Relief
+
+Universal coverage with no cost sharing would stop new medical debt for covered care, but it would not help people who already owe. Americans owed at least \$220 billion in medical debt in 2021 \[12\]. This proposal would:
+
+- **Keep medical debt off credit reports.** A federal rule removing medical bills from credit reports was vacated by a federal court in 2025 \[13\]. This proposal would put that protection in statute, cap interest on medical debt, and bar liens on or foreclosure of a family's home to collect it, enforced by private suits and state attorneys general.
+- **Buy and cancel existing debt once.** The federal government would work through state programs and nonprofit purchasers to buy medical debt at secondary-market prices and cancel it, starting with lower-income households and the largest debts relative to income. Illinois used about \$10 million to clear more than \$1.1 billion of medical debt this way \[14\]. Cancelled debt would not count as taxable income. The program would be one-time and paid from the share of carbon and methane fee revenue reserved for one-time costs.
 
 # Rural Healthcare Stability
 
@@ -410,6 +459,8 @@ This proposal supports:
 
 Loan forgiveness and training incentives would support physicians, dentists, optometrists, nurses, and behavioral-health providers who serve underserved and rural communities, paired with expanded training capacity.
 
+Workforce programs, including more residency positions and expanded community health centers, would be paid from the UHI Trust Fund from the first year of the first phase, so that the supply of care grows before demand rises. A minimum share of UHI spending would go to primary care.
+
 Healthcare access should not depend on where someone lives.
 
 # Why Preserve Private Choice?
@@ -422,7 +473,9 @@ The goal is not government monopoly.
 
 The goal is universal coverage.
 
-Private providers would continue to deliver care, and private insurers could offer supplemental coverage alongside UHI. Keeping the public plan as the single source of baseline coverage avoids the risk-selection and overpayment problems seen when private plans substitute for public coverage. For example, the Medicare Payment Advisory Commission estimates that Medicare will spend 14 percent, or about \$76 billion, more in 2026 on Medicare Advantage enrollers than it would on the same beneficiaries in traditional Medicare, largely because of favorable selection and coding intensity \[4\].
+Private providers would continue to deliver care, and private insurers could offer supplemental coverage alongside UHI. Keeping the public plan as the single source of baseline coverage avoids the risk-selection and overpayment problems seen when private plans substitute for public coverage. For example, the Medicare Payment Advisory Commission estimates that Medicare will spend 14 percent, or about \$76 billion, more in 2026 on Medicare Advantage enrollers than it would on the same beneficiaries in traditional Medicare, largely because of favorable selection and coding intensity \[4\]. This proposal would correct those overpayments now, keeping the savings in Medicare's own trust funds, and would close Medicare Advantage to new enrollment once universal enrollment begins, moving its enrollees into UHI.
+
+Supplemental plans would be sold with standardized benefit descriptions, agent pay could not vary by plan, and no seller could claim that a supplemental plan replaces UHI.
 
 Allowing private providers and supplemental coverage may:
 
@@ -468,7 +521,7 @@ Potential steps include:
 
 - **Phase 1**
 
-  - Expanded Medicare buy-in options.
+  - Expanded buy-in options. The buy-in would offer the UHI benefit itself, with no copays or deductibles, administered by the Centers for Medicare & Medicaid Services, rather than today's Medicare design with its gaps in out-of-pocket protection, dental, vision, and hearing coverage.
 
 - **Phase 2**
 
@@ -493,6 +546,8 @@ At every stage:
 - Adjustments made.
 
 The objective is successful implementation rather than rapid implementation.
+
+Each phase after the first would begin automatically once published capacity measures meet thresholds set in law: primary-care clinicians per 100,000 residents, waiting times for new appointments, and rural access. If a measure falls short, the next phase would wait, and the Secretary would report the shortfall and the plan to close it to Congress each year.
 
 Because Medicare's Hospital Insurance trust fund is projected to run out of reserves in the second quarter of 2033 \[2\], a Medicare-based first phase would need its own financing.
 
@@ -549,7 +604,7 @@ What rules should govern supplemental coverage, including whether it may duplica
 
 ## Utilization Without Cost Sharing
 
-What mechanisms should manage utilization and spending growth when covered care carries no copays or deductibles?
+What mechanisms should manage utilization and spending growth when covered care carries no copays or deductibles, given the limits this proposal places on prior authorization? Which services, if any, belong on the prior-authorization list, and where should the primary-care spending floor and the capacity thresholds be set?
 
 ## Long-Term Care
 
@@ -605,6 +660,12 @@ Addressing those risks will require workforce development, provider participatio
 
 Recognizing these tradeoffs is essential to evaluating whether Universal Health Insurance would achieve its intended goals.
 
+## Patient Rights and Market Structure
+
+Statutory coverage rights and limits on prior authorization protect patients from arbitrary denials, but they also remove tools for controlling use, which raises spending. A statutory benefit floor is slow to change as medicine advances.
+
+Separating insurers from pharmacy benefit managers, and pharmacy benefit managers from pharmacies, will face years of litigation and may disrupt pharmacy access during divestiture. Public administration of the pharmacy benefit is untested at national scale.
+
 ## Transition Risk
 
 Any large-scale healthcare reform faces implementation risks.
@@ -634,6 +695,8 @@ Several assumptions remain untested, including:
 - Workforce impacts.
 
 - Fiscal sustainability.
+
+- The cost of patient coverage rights, site-neutral payment, workforce programs, and one-time medical debt relief, none of which has been scored.
 
 This paper should therefore be understood as a framework rather than a finished implementation plan.
 
@@ -706,3 +769,15 @@ The purpose is to begin it.
 \[7\] Linda J. Blumberg et al., *From Incremental to Comprehensive Health Insurance Reform: How Various Reform Options Compare on Coverage and Costs*, Urban Institute (October 2019); data brief via the Commonwealth Fund. https://datacenter.commonwealthfund.org/sites/default/files/2019-10/Blumberg_comparing_reform_options_building_ACA_single_payer_db.pdf
 
 \[8\] Statement of Charles P. Blahous before the U.S. Senate Committee on the Budget (May 12, 2022). https://www.budget.senate.gov/download/charles-blahous_-witness-testimony-&download=1
+
+\[9\] Mark Cuban and Wendell Potter on *The Weekly Show with Jon Stewart*, "A Healthcare Fix w/ Mark Cuban & Wendell Potter" (December 2, 2026). https://www.youtube.com/watch?v=U8VpE4A6E0w
+
+\[10\] "UnitedHealthcare Pays Optum Providers More Than Non-Optum Providers," *Health Affairs* (2025). https://www.healthaffairs.org/doi/abs/10.1377/hlthaff.2025.00155
+
+\[11\] Office of Senator Elizabeth Warren, press release introducing the bipartisan Break Up Big Medicine Act with Senator Josh Hawley (February 10, 2026). https://www.warren.senate.gov/newsroom/press-releases/warren-hawley-introduce-bipartisan-bill-to-break-up-big-medicine
+
+\[12\] KFF, "The Burden of Medical Debt in the United States." https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/
+
+\[13\] NPR, "Americans' medical debt can stay in credit reports, judge rules" (July 15, 2025). https://www.npr.org/2025/07/15/nx-s1-5468438/medical-debt-credit-reports-ruling
+
+\[14\] *Governing*, "How Illinois Turned \$10 Million into \$1.1 Billion in Medical Debt Relief." https://www.governing.com/finance/how-illinois-turned-10-million-into-1-1-billion-in-medical-debt-relief

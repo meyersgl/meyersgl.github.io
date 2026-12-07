@@ -1,6 +1,6 @@
 # Chapter 27 revenue-to-use assignments. Every stream has exactly one use.
 # Chapter files reference these IDs in their front matter (revenue_streams).
-# Decision records: 0004, 0005, 0006, 0008, 0034, 0037.
+# Decision records: 0004, 0005, 0006, 0008, 0034, 0037, 0047.
 streams:
   - id: wealth-tax
     name: Extreme Wealth Fair-Share Tax (including in-kind share payments)
@@ -62,6 +62,10 @@ streams:
     name: Recovered fraud and improper payments
     behavior: unpredictable
     use: Returned to the originating program; not platform revenue
+  - id: ma-payment-corrections
+    name: Medicare Advantage payment corrections for favorable selection and coding intensity (Section 5.1.6)
+    behavior: declining
+    use: Medicare trust funds; not platform revenue
   - id: productive-borrowing
     name: Borrowing
     behavior: n/a
