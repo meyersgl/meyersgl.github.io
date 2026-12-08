@@ -80,6 +80,8 @@ The following subjects may warrant future national discussion but are not curren
 
 - Congressional representation reform
 
+- An amendment allowing Congress to tax net worth without apportionment among the states, to be proposed if the Supreme Court holds the Extreme Wealth Fair-Share Tax invalid as an unapportioned direct tax (Section 2.1)
+
 - Constitutional ethics requirements for federal officeholders
 
 - Constitutional protection for the independence of federal investigations and prosecutions (pursued by statute in Section 15.11; an amendment would be considered only if courts reject that approach)
