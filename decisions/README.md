@@ -51,3 +51,4 @@ Each file records one settled policy or project choice: the question, the decisi
 | 0045 | Spending cap, recession-valve inflation threshold, and Reserve target set by rule |
 | 0046 | 4 percent nominal GDP level path replaces the 4–5 percent growth-rate target |
 | 0047 | UHI patient rights, administration without middlemen, health-care market separation, and medical debt relief |
+| 0048 | Wealth tax constitutional safeguards: prompt review, gain-based exit tax, and an amendment backstop |

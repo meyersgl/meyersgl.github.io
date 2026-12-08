@@ -4,6 +4,15 @@ Newest first. Each entry lists what changed and which decision records it follow
 
 ## Unreleased
 
+### Wealth tax constitutional safeguards (decision 0048)
+- Chapter 2: Section 2.1 adds prompt review (three-judge court, direct appeal to the Supreme Court) with wealth tax collections held unspent until the Court rules and refunded with interest if the tax is struck down; the exit tax now taxes only gain, as a deemed sale under 26 U.S.C. 877A, instead of 40 percent of net worth; Appendix A is named as the backstop. Section 2.13 states the *Pollock* and *NFIB v. Sebelius* point, the basis argument, and the political cost; new source [11].
+- Chapter 27: Section 27.5 bars any transfer or draw from wealth tax receipts until the Supreme Court has ruled.
+- Appendix A: an amendment allowing an unapportioned tax on net worth is listed among future considerations, to be proposed if Section 2.1 is struck down.
+- Data: `data/revenue-estimates.csv` notes that the published wealth tax estimates include a 40 percent exit tax on net worth, unlike the platform's gain-based exit tax.
+
+### Reviewer comments
+- Appendix E.6: Erik M. Jensen (Case Western Reserve University) credited for his review of the wealth tax under the Direct Tax Clause and the Sixteenth Amendment; the introduction now covers legal risks as well as estimates. His full comment and the platform's response are published in `reviews/2026-12-08-jensen-wealth-tax.md`. Thanks to Professor Jensen for his review.
+
 ### Universal Health Insurance: patient rights, administration, and market integrity (decision 0047)
 - Chapter 5: new Sections 5.4 (Patient Coverage Rights: statutory benefit floor, Coverage Standards Board, prior-authorization limits, appeals and enforcement), 5.5 (public administration with an ownership firewall and a public pharmacy benefit), 5.6 (public data, no gag clauses, conflict-of-interest and marketing rules), and 5.7 (medical debt credit-reporting ban and one-time debt relief), each with an honest limit.
 - Chapter 5: Section 5.1.3 adds phased site-neutral payment and payment in full; Section 5.1.5 funds workforce programs and a primary-care floor from the Trust Fund from Phase 1; Section 5.1.6 makes the Phase 1 buy-in offer the UHI benefit, corrects Medicare Advantage overpayments now, and closes Medicare Advantage at universal enrollment.
