@@ -12,6 +12,7 @@ Newest first. Each entry lists what changed and which decision records it follow
 
 ### Reviewer comments
 - Appendix E.6: Erik M. Jensen (Case Western Reserve University) credited for his review of the wealth tax under the Direct Tax Clause and the Sixteenth Amendment; the introduction now covers legal risks as well as estimates. His full comment and the platform's response are published in `reviews/2026-12-08-jensen-wealth-tax.md`. Thanks to Professor Jensen for his review.
+- Appendix E.6: a follow-up comment from Professor Jensen (December 11) that appreciation, once taxed, can be income only once, logged as a further reason the wealth tax cannot rely on the Sixteenth Amendment. No change to Section 2.1.
 
 ### Universal Health Insurance: patient rights, administration, and market integrity (decision 0047)
 - Chapter 5: new Sections 5.4 (Patient Coverage Rights: statutory benefit floor, Coverage Standards Board, prior-authorization limits, appeals and enforcement), 5.5 (public administration with an ownership firewall and a public pharmacy benefit), 5.6 (public data, no gag clauses, conflict-of-interest and marketing rules), and 5.7 (medical debt credit-reporting ban and one-time debt relief), each with an honest limit.
